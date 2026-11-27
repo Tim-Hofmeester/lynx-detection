@@ -50,4 +50,5 @@ The Resource-Selection-Probability-Functions R script contains the code to run t
 
 <b>Repository</b>
 
-A version of this repository is archived using Zenodo.
+A version of this repository is archived using Zenodo:  
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24592114.svg)](https://doi.org/10.5281/zenodo.24592114)
